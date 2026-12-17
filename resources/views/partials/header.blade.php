@@ -106,18 +106,11 @@
     {{-- Menu de editorias (show_on_home) --}}
     <nav class="border-t border-[#D5E3F3] dark:border-zinc-800 transition-colors" aria-label="Editorias">
         <div
-            class="max-w-6xl mx-auto px-4 flex items-center gap-6 sm:gap-8 overflow-x-auto text-sm font-bold uppercase tracking-wider text-[#1F3A5F] dark:text-zinc-200">
-
-            <a href="{{ route('home') }}"
-                class="py-3.5 whitespace-nowrap border-b-2 border-transparent hover:text-[#C4501A]">
-                Capa
-            </a>
+            class="max-w-6xl mx-auto px-4 flex flex-wrap items-center justify-between gap-x-5 gap-y-1 font-raleway text-sm font-extrabold tracking-normal text-[#1F3A5F] dark:text-zinc-200">
 
             @foreach ($menuCategories ?? [] as $category)
-                {{-- A cor da editoria (campo color) vira o sublinhado ao passar o mouse --}}
                 <a href="{{ route('categories.show', $category->slug) }}"
-                    style="--c: {{ $category->color ?? '#C4501A' }};"
-                    class="py-3.5 whitespace-nowrap border-b-2 border-transparent hover:border-[color:var(--c)] hover:text-[#C4501A]">
+                    class="py-3 whitespace-nowrap hover:text-[#C4501A] transition-colors">
                     {{ $category->name }}
                 </a>
             @endforeach

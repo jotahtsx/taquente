@@ -19,10 +19,12 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="bg-white text-zinc-900 antialiased">
+<body class="min-h-screen bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased transition-colors">
 
     {{-- Cabeçalho e Navegação --}}
     @include('partials.header')
+
+    @include('partials.ad-banner')
 
     {{-- Conteúdo Principal --}}
     <main class="max-w-6xl mx-auto px-4 py-6">
