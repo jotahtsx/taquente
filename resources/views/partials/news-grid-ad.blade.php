@@ -2,7 +2,7 @@
 <section class="py-6 border-b border-zinc-200 dark:border-zinc-800 transition-colors">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
 
-        {{-- Esquerda: 8 notícias em grid 4x2 (ocupa 9 ou 10 das 12 colunas no desktop) --}}
+        {{-- Esquerda: 8 notícias em grid 4x2 (ocupa 9 das 12 colunas no desktop) --}}
         <div class="lg:col-span-9 grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6">
 
             @php
@@ -26,9 +26,9 @@
                             class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300">
                     </a>
 
-                    <h3 class="font-raleway text-[13px] sm:text-sm font-semibold leading-snug line-clamp-3">
-                        <a href="#"
-                            class="text-zinc-900 dark:text-zinc-100 hover:text-[#0073E6] dark:hover:text-sky-400 transition-colors">
+                    <h3
+                        class="font-editorial text-[15px] sm:text-base font-bold leading-[1.2] tracking-[-0.015em] line-clamp-3">
+                        <a href="#" class="text-zinc-900 dark:text-zinc-100 hover:opacity-80 transition-opacity">
                             {{ $item['title'] }}
                         </a>
                     </h3>
